@@ -12,11 +12,11 @@ const works=[
 const intro=document.getElementById("intro");
 if(intro){intro.addEventListener("click",()=>intro.classList.add("skip"));intro.addEventListener("animationend",e=>{if(e.target===intro&&e.animationName==="introOut")intro.remove()})}
 const gEl=document.getElementById("grid");
-gEl.innerHTML=works.map((w,i)=>`<div class="card" role="button" tabindex="0" data-i="${i}" aria-label="${esc(w.t)}を再生"><div class="sticker"><div class="thumb"><img src="media/${esc(w.poster||w.id)}.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">${esc(w.d)}</span></div></div><div class="awards cw">${(w.won||[]).map(x=>`<span>${esc(x)} 受賞</span>`).join("")}${w.sel?`<span>${esc(w.sel)} 入選</span>`:""}</div><h3>${esc(w.t)}</h3><p class="meta">${[w.g,w.y].filter(Boolean).map(esc).join("｜")}</p><p class="d">${esc(w.desc)}</p><div>${w.cast?`<span class="more">あらすじ・キャスト・スタッフを見る</span>`:""}</div></div>`).join("");
+gEl.innerHTML=works.map((w,i)=>`<div class="card" role="button" tabindex="0" data-i="${i}" aria-label="${esc(w.t)}を再生"><div class="sticker"><div class="thumb"><img src="${esc(w.poster||w.id)}.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">${esc(w.d)}</span></div></div><div class="awards cw">${(w.won||[]).map(x=>`<span>${esc(x)} 受賞</span>`).join("")}${w.sel?`<span>${esc(w.sel)} 入選</span>`:""}</div><h3>${esc(w.t)}</h3><p class="meta">${[w.g,w.y].filter(Boolean).map(esc).join("｜")}</p><p class="d">${esc(w.desc)}</p><div>${w.cast?`<span class="more">あらすじ・キャスト・スタッフを見る</span>`:""}</div></div>`).join("");
 const dlg=document.getElementById("dlg"),dv=document.getElementById("dl-v");
 gEl.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();e.target.click()}});
 gEl.addEventListener("click",e=>{const c=e.target.closest(".card");if(!c)return;const w=works[+c.dataset.i];
-  dv.poster=`media/${w.poster||w.id}.jpg`;dv.src=`media/${w.id}.mp4`;
+  dv.poster=`${w.poster||w.id}.jpg`;dv.src=`${w.id}.mp4`;
   document.getElementById("dl-title").textContent=w.t;
   document.getElementById("dl-meta").textContent=[w.g,w.y,w.d].filter(Boolean).join("｜");
   const rows=r=>`<dl class="cr">${r.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v.map(esc).join("<br>")}</dd>`).join("")}</dl>`;
