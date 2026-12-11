@@ -1,0 +1,33 @@
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const STAFF=[["監督",["辻本 智帆"]],["プロデューサー",["上ノ山 和津子"]],["助監督",["出口 悠"]],["ラインプロデューサー",["岡 律奈"]],["脚本",["出口 悠","下 桃子","西村 咲"]],["アシスタントプロデューサー",["岡 凜花"]],["撮影",["池田 そら","小城 優"]],["録音",["山本 友","神谷 眞白"]],["照明",["西村 咲","青笹 祐美"]],["俳優",["小玉 彩乃"]],["編集",["安田 琴葉"]],["音楽制作",["伊藤 咲"]],["美術",["下 桃子"]],["スクリプト",["安井 環"]]];
+const works=[
+ {id:"kagero",off:"https://www.48hourfilm.com/osaka",t:"かげろう",g:"感動もの",c:"大阪",y:"2026年10月18日",d:"7:33",won:["学生賞","審査員特別賞"],nom:["主演女優賞","助演女優賞","脚本賞","セリフ賞","ロケーション賞","学生賞","観客賞"],desc:"教育実習生の先生に告白し、振られた女子高校生・仁美。胸にしまい込んだはずの想いは、体育館倉庫で二人きりになった瞬間、堪えきれずに溢れ出し、そっと手を伸ばす。だが、その手は再びかわされ、どんなに願っても報われない想いがあることを知る。",cast:[["真島 仁美",["島田 愛梨珠"]],["伊藤 澪",["芳野 新"]],["後輩",["近藤 ゆずは"]],["田中先生",["BiX"]]],staff:[["監督",["辻本 智帆"]],["プロデューサー",["上ノ山 和津子"]],["助監督",["出口 悠"]],["ラインプロデューサー",["岡 律奈"]],["脚本",["出口 悠","下 桃子","西村 咲"]],["アシスタントプロデューサー",["岡 凜花"]],["撮影",["池田 そら","安田 琴葉"]],["録音",["山本 友","岡 凛花"]],["照明",["西村 咲","出口 悠"]],["俳優",["小玉 彩乃","伊藤 咲","上ノ山 和津子"]],["編集",["安田 琴葉","小玉 彩乃","出口 悠","下 桃子"]],["カラーグレーディング",["上ノ山 和津子","BiX"]],["音楽制作",["伊藤 咲"]],["美術",["下 桃子"]],["スクリプト",["安井 環"]]]},
+ {id:"shinoburedo",t:"しのぶれど",g:"青春",y:"2026年9月16日",d:"1:20",desc:"今日もまた、ラブレターを渡せなかった。好きな人の部活を遠くから見つめる女子高校生・もも。諦めて帰ろうとした雨の帰り道、隠し続けた想いを綴った手紙は、水たまりへ落ちてしまう。そっと手を差し伸べてくれたのは、ほかでもないその人だった───。隠しても、こぼれ落ちてしまう恋心を描いた短編です。",cast:[["出演",["下 桃子","小玉 彩乃"]]],staff:[["監督",["辻本 智帆"]],["プロデューサー",["上ノ山 和津子"]],["助監督",["出口 悠"]],["ラインプロデューサー",["岡 律奈"]],["脚本",["出口 悠","下 桃子"]],["アシスタントプロデューサー",["岡 凜花"]],["撮影",["池田 そら","西村 咲","安田 琴葉"]],["録音",["山本 友","小玉 彩乃"]],["照明",["西村 咲","安田 琴葉"]],["制作",["安井 環"]],["編集",["安田 琴葉","小玉 彩乃","下 桃子","上ノ山 和津子"]],["音楽制作",["伊藤 咲"]],["美術",["下 桃子"]],["スチール",["安井 環"]]]},
+ {id:"over",poster:"over_t",t:"OVER",g:"ゲーム",c:"東京",y:"2025年11月16日",d:"7:51",desc:"吹けば何でも手に入る──不思議な笛を手にしたKotomi。欲しいものを次々と手に入れ、すべてを手にした気分に浸っていた。ある日、この世界の住人・Hiroshiから「求めれば求めるほど、その代償を払うことになる」と忠告を受ける。しかし自分の力を信じきったKotomiは、その言葉に耳を貸さない。願いを重ねた先で、彼女が払うことになる代償とは───。何でもすぐに生み出せる生成AIの時代に、「求めること」の危うさを問いかける作品です。",cast:[["Kotomi Kawaguchi",["東 茉凜"]],["Hiroshi",["酒井 善史"]],["Haruki",["山田 岳功"]]],staff:[["監督",["辻本 智帆"]],["プロデューサー",["上ノ山 和津子"]],["助監督",["出口 悠"]],["ラインプロデューサー",["岡 律奈"]],["脚本",["出口 悠"]],["アシスタントプロデューサー",["岡 凜花"]],["撮影",["池田 そら","小城 優"]],["録音",["山本 友","岡 凜花"]],["照明",["西村 咲","青笹 祐美"]],["俳優",["小玉 彩乃"]],["編集",["安田 琴葉","小玉 彩乃","上ノ山 和津子","出口 悠","西村 咲"]],["音楽制作",["伊藤 咲"]],["美術",["下 桃子"]],["スクリプト",["安井 環"]]]},
+ {id:"seimeichu",poster:"seimeichu_t",t:"正迷中",g:"探偵",c:"東京",y:"2025年5月25日",d:"8:16",won:["作品賞 3位","学生賞","監督賞"],off:"https://www.48hourfilm.com/tokyo/48hfp/2025",nom:["主演女優賞","助演女優賞","脚本賞"],desc:"高校2年生である鮫島加奈（17）は探偵を目指していて、自主的に学校で依頼を受けている。何度か依頼を受けたことのある鮎川凛々華（17）に今回も依頼され調査をしていた。いつもは軽い内容だが今回は誹謗中傷してくる相手を突き止めて欲しいという深刻な内容。調査の結果凛々華の友達である池田千尋（17）が犯人だとわかる。本当に真実を伝えていいかどうか悩む加奈だったが、探偵という職務を全うするべきだという正義感から犯人を伝えることに。驚く凛々華だったが、なんとか受け止めその日は終わる。本当に真実を伝えることが正しかったのか再び悩み立ち尽くす。",cast:[["鮫島 加奈",["島田 愛梨珠"]],["鮎川 凜々香",["東 茉凜"]]],staff:STAFF},
+ {id:"mokushungiku",off:"https://art-filmfest.com/filmfest/festival-event/%E6%B5%B7%E3%81%8C%E8%B5%B0%E3%82%8B%E3%82%A8%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0%E3%82%A2%E3%83%AF%E3%83%BC%E3%83%89/",offLabel:"入選作品の一覧を見る ↗",poster:"mokushungiku_t",t:"木春菊",g:"青春",c:"東京",y:"2025年5月18日",d:"7:23",sel:"海が走るエンドロールフィルムアワード2026",desc:"友人さくらに想いを寄せる主人公・みかの心の葛藤を描く物語。放課後、演劇部の練習に付き合う中で、劇中のセリフがきっかけとなり、抑えていた感情があふれ出す。舞台の言葉と現実の想いが重なり合う瞬間、みかは初めて「好き」と伝える───。日常のささやかな時間に潜む切なさや、思わずこぼれる本心の尊さをやわらかな映像で紡ぐ、瑞々しい青春短編です。",cast:[["谷口 実花",["島田 愛梨珠"]],["高橋 桜",["東 茉凜"]]],staff:STAFF},
+ {id:"marie",poster:"marie_t",t:"マリー",g:"ホラー",c:"東京",y:"2025年3月22日",d:"5:28",desc:"いじめによって命を絶った生徒・マリーの影に取り憑かれていく高校教師・由樹を描くホラー短編です。加害者でありながら罪の意識を持たず日常を送っていた由樹は、ある日を境に、あらゆる場面でマリーの姿と重なるようになります。逃げ込んだ先で謝罪と救いを求めるも、最後にはマリーに捕らわれてしまう───。罪と向き合わぬ者に迫る恐怖と執念の物語です。",cast:[["マリー",["堀内 優美 ティファニー"]],["由樹",["岡 凜花"]],["生徒",["小玉 彩乃","出口 悠","岡 律奈"]]],staff:STAFF}
+];
+const intro=document.getElementById("intro");
+if(intro){intro.addEventListener("click",()=>intro.classList.add("skip"));intro.addEventListener("animationend",e=>{if(e.target===intro&&e.animationName==="introOut")intro.remove()})}
+const gEl=document.getElementById("grid");
+gEl.innerHTML=works.map((w,i)=>`<div class="card" role="button" tabindex="0" data-i="${i}" aria-label="${esc(w.t)}を再生"><div class="sticker"><div class="thumb"><img src="media/${esc(w.poster||w.id)}.jpg" alt="" loading="lazy"><span class="play"></span><span class="dur">${esc(w.d)}</span></div></div><div class="awards cw">${(w.won||[]).map(x=>`<span>${esc(x)} 受賞</span>`).join("")}${w.sel?`<span>${esc(w.sel)} 入選</span>`:""}</div><h3>${esc(w.t)}</h3><p class="meta">${[w.g,w.y].filter(Boolean).map(esc).join("｜")}</p><p class="d">${esc(w.desc)}</p><div>${w.cast?`<span class="more">あらすじ・キャスト・スタッフを見る</span>`:""}</div></div>`).join("");
+const dlg=document.getElementById("dlg"),dv=document.getElementById("dl-v");
+gEl.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("card")){e.preventDefault();e.target.click()}});
+gEl.addEventListener("click",e=>{const c=e.target.closest(".card");if(!c)return;const w=works[+c.dataset.i];
+  dv.poster=`media/${w.poster||w.id}.jpg`;dv.src=`media/${w.id}.mp4`;
+  document.getElementById("dl-title").textContent=w.t;
+  document.getElementById("dl-meta").textContent=[w.g,w.y,w.d].filter(Boolean).join("｜");
+  const rows=r=>`<dl class="cr">${r.map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v.map(esc).join("<br>")}</dd>`).join("")}</dl>`;
+  const aw=(w.won?`<div class="syn"><h4>受賞</h4><ul class="pills won">${w.won.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><h4>ノミネート</h4><ul class="pills">${w.nom.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${w.off?`<p style="margin:16px 0 0"><a class="offl" href="${esc(w.off)}" target="_blank" rel="noopener">大会公式サイトの結果発表を見る ↗</a></p>`:""}</div>`:"")+(w.sel?`<div class="syn"><h4>入選</h4><ul class="pills won"><li>${esc(w.sel)}</li></ul>${w.off?`<p style="margin:16px 0 0"><a class="offl" href="${esc(w.off)}" target="_blank" rel="noopener">${esc(w.offLabel||"大会公式サイトの結果発表を見る ↗")}</a></p>`:""}</div>`:"");
+  document.getElementById("dl-more").innerHTML=w.cast?aw+`<div class="syn"><h4>${esc(w.synLabel||"あらすじ")}</h4><p>${esc(w.desc)}</p></div><div><h4>キャスト</h4>${rows(w.cast)}</div><div class="staff"><h4>スタッフ</h4>${rows(w.staff)}</div>`:"";
+  dlg.scrollTop=0;
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute("open","");
+  dv.play().catch(()=>{});
+});
+const shut=()=>{dv.pause();dlg.close()};
+document.getElementById("dl-close").addEventListener("click",shut);
+dlg.addEventListener("click",e=>{if(e.target===dlg)shut()});
+dlg.addEventListener("close",()=>dv.pause());
+}
